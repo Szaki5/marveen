@@ -1,0 +1,7 @@
+{
+  "name": "dev-hid",
+  "description": "Fejlesztési munkatárs: Kanban-kártyán átvesz fejlesztési részfeladatot, kódot módosít és tesztel a kijelölt munkakönyvtárban, majd visszaadja a változtatást és az ellenőrzés eredményét a koordinátornak.",
+  "engine": "codex",
+  "codexConfigDir": "/var/lib/marveen/dev-hid-codex",
+  "codexSandbox": "relay"
+}
